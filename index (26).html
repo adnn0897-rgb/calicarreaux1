@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calicarreaux – Showroom de carrelage à Meknès</title>
+<meta name="description" content="Calicarreaux, magasin de carrelage et revêtement à Meknès : grès cérame, faïence, effet marbre, carreaux décoratifs. Showroom ouvert du lundi au samedi, de 9h à 18h.">
+<meta name="theme-color" content="#1B4332">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Calicarreaux","description":"Magasin de carrelage et revêtement à Meknès","telephone":"+212661210444","address":{"@type":"PostalAddress","addressLocality":"Meknès","addressCountry":"MA"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"18:00"}]}</script>
+<style>
+:root{
+  --g9:#1B4332;--g7:#2D6A4F;--g6:#40916C;--stone:#FAF9F6;--line:#D8E2DC;--ink:#18181B;--txt:#3F3F46;--logo-g:#4ADE80;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--txt);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;color:var(--ink);line-height:1.08;font-weight:600}
+:focus-visible{outline:3px solid var(--g6);outline-offset:3px}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+section{padding:92px 0}
+.mint{background:var(--stone)}
+.sh{max-width:620px;margin-bottom:42px}
+.sh h2{font-size:clamp(38px,5vw,58px)}
+.sh p{margin-top:14px;font-size:17px}
+.i{width:20px;height:20px;fill:currentColor;flex:none}
+
+/* En-tête transparent : non fixe, superposé au hero */
+.top{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;flex-direction:column;align-items:center;gap:12px;padding:22px 4% 0;background:none}
+.brand{display:flex;align-items:center;justify-content:center;flex-wrap:nowrap;gap:6px clamp(8px,1.8vw,26px);color:#fff;text-shadow:0 1px 14px rgba(0,0,0,.45)}
+.brand .mark{flex:none;width:clamp(42px,8.5vw,130px);height:auto}
+.brand-name{font:800 clamp(22px,6.4vw,84px)/1 'Plus Jakarta Sans',system-ui,sans-serif;letter-spacing:.01em;white-space:nowrap}
+.brand-name b{color:var(--logo-g);font-weight:700}
+.px{flex:none;width:clamp(16px,3.6vw,54px);height:auto;align-self:flex-end}
+.pxl{transform:scaleX(-1)}
+.menu{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 28px;font-size:14px;font-weight:600}
+.menu a{position:relative;padding:4px 0;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.4)}
+.menu a:not(.menu-wa)::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--logo-g);transition:width .25s}
+.menu a:not(.menu-wa):hover::after{width:100%}
+.menu .sep{width:1px;height:20px;background:rgba(255,255,255,.35)}
+.menu .menu-wa{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border:1.5px solid rgba(255,255,255,.75);border-radius:999px;text-shadow:none;transition:background .25s,color .25s}
+.menu .menu-wa:hover{background:#fff;color:var(--g9)}
+.rule{display:block;width:72px;height:2px;margin:26px auto 0;background:linear-gradient(90deg,transparent,var(--logo-g),transparent)}
+
+/* Boutons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font:700 15px 'Plus Jakarta Sans',sans-serif;border:2px solid transparent;cursor:pointer;transition:background .25s,color .25s,transform .25s}
+.btn-g{background:var(--g7);color:#fff;box-shadow:0 10px 24px -10px rgba(64,145,108,.8)}
+.btn-g:hover{background:var(--g9);transform:translateY(-2px)}
+.btn-logo{background:var(--logo-g);color:#06281A;box-shadow:0 10px 24px -10px rgba(74,222,128,.8)}
+.btn-logo:hover{background:#22C55E;color:#06281A;transform:translateY(-2px)}
+.btn-w{background:#fff;color:var(--g9);border-color:var(--g6)}
+.btn-w:hover{background:var(--g7);color:#fff}
+.btn-s{padding:10px 20px;font-size:14px}
+
+/* Hero */
+.hero{position:relative;display:flex;align-items:center;color:#fff;padding:230px 0 90px;overflow:hidden;
+  background:radial-gradient(ellipse 60% 55% at 88% 100%,rgba(34,197,94,.30),transparent 70%),radial-gradient(ellipse 45% 40% at 100% 0,rgba(34,197,94,.14),transparent 70%),#050807}
+@media(max-width:700px){.top{gap:10px;padding-top:18px}.menu{gap:6px 16px;font-size:13px}.menu .sep{display:none}.hero{padding:170px 0 56px}}
+
+.hero .wrap{position:relative;z-index:2}
+.hero .hero-in{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hero-fx{position:absolute;inset:0;z-index:1;width:100%;height:100%;pointer-events:none}
+.kick{display:flex;align-items:center;gap:16px;color:var(--logo-g);font:700 clamp(13px,1.4vw,17px)/1.3 'Plus Jakarta Sans',sans-serif;letter-spacing:.05em;text-transform:uppercase}
+.kick::after{content:"";width:64px;height:2px;background:var(--logo-g);flex:none}
+.hero h1{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;color:#fff;font-size:clamp(30px,5vw,66px);line-height:1.06;letter-spacing:-.005em;text-transform:uppercase;margin-top:22px}
+.hero h1 i{font-style:normal;color:var(--logo-g);padding:0 .12em}
+.hero h1 span{white-space:nowrap}
+.script{font:700 clamp(30px,3.9vw,50px)/1.2 'Dancing Script',cursive;color:#fff;margin-top:18px}
+.script em{font-style:normal;color:var(--logo-g)}
+.lead{max-width:470px;margin-top:20px;font-size:clamp(15px,1.45vw,18px);color:#B9C6BF}
+.hero .cta{justify-content:flex-start;margin-top:32px}
+.btn-o{background:transparent;color:#fff;border-color:var(--logo-g)}
+.btn-o .i{color:var(--logo-g)}
+.btn-o:hover{background:rgba(74,222,128,.14);transform:translateY(-2px)}
+.tiles{position:relative;width:100%;max-width:600px;aspect-ratio:580/340;justify-self:end}
+.t{position:absolute;aspect-ratio:1;transform:translate(-50%,-50%) rotate(45deg);border:2px solid rgba(255,255,255,.88);box-shadow:0 18px 34px -14px rgba(0,0,0,.8)}
+.tw{left:27.6%;top:25%;width:16.5%;background:linear-gradient(115deg,transparent 40%,rgba(120,130,125,.45) 41%,transparent 43%),linear-gradient(35deg,transparent 58%,rgba(120,130,125,.3) 59%,transparent 61%),linear-gradient(135deg,#fff,#e4e9e6)}
+.tk{left:49.1%;top:45.6%;width:30.5%;border-width:3px;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.75) 30.6%,transparent 31.6%),linear-gradient(20deg,transparent 52%,rgba(255,255,255,.6) 52.5%,transparent 53.5%),linear-gradient(160deg,transparent 66%,rgba(255,255,255,.45) 66.5%,transparent 67.5%),linear-gradient(135deg,#1b1d1c,#050606)}
+.tb1{left:71.2%;top:25%;width:16.5%;background:linear-gradient(135deg,#e9e0d0,#cfc3ae)}
+.tg{left:85%;top:50.6%;width:20.1%;background:radial-gradient(circle at 35% 30%,rgba(190,255,215,.5),transparent 35%),linear-gradient(120deg,transparent 40%,rgba(210,255,225,.55) 41%,transparent 43%),linear-gradient(40deg,transparent 55%,rgba(210,255,225,.4) 56%,transparent 58%),linear-gradient(135deg,#1a8a52,#0a4a2c)}
+.tb2{left:14.7%;top:50.6%;width:18.3%;background:linear-gradient(120deg,transparent 45%,rgba(150,135,110,.4) 46%,transparent 48%),linear-gradient(135deg,#ddd3c0,#bfb29b)}
+.tb3{left:28.4%;top:74.1%;width:19.5%;background:linear-gradient(135deg,#eadfc9,#d3c3a6)}
+.tb4{left:69%;top:74.1%;width:18.3%;background:linear-gradient(135deg,#e2dbd0,#c6bcab)}
+.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:34px}
+
+/* Atouts */
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:36px;padding-top:30px}
+.why div{border-left:3px solid var(--g6);padding-left:20px}
+.why h3{font-size:30px;margin-bottom:6px}
+
+/* Catalogue */
+.fl{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.f,.ctb{padding:10px 20px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:600 14px 'Plus Jakarta Sans',sans-serif;color:var(--g9);cursor:pointer;transition:background .2s,color .2s}
+.f:hover,.ctb:hover{border-color:var(--g6)}
+.f[aria-pressed=true],.ctb[aria-pressed=true]{background:var(--g9);color:#fff;border-color:var(--g9)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:24px}
+.fh{display:flex;align-items:center;gap:18px;font-size:clamp(30px,4vw,40px);margin-bottom:22px}
+.fh::after{content:"";flex:1;height:1px;background:var(--line)}
+.fg+.fg{margin-top:56px}
+.card.solo{align-self:start}
+.cat-banner{padding:76px 0 0;background:#fff}
+.cb-t{text-align:center;font-size:clamp(44px,7vw,84px);font-weight:600;letter-spacing:.16em;padding-left:.16em;line-height:1;color:var(--g9)}
+.cb-band{margin-top:26px;padding:30px 4%;text-align:center;color:#fff;
+  background:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px) 0 0/56px 56px,linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px) 0 0/56px 56px,linear-gradient(100deg,#1B4332,#2D6A4F)}
+@media(max-width:380px){.cb-t{font-size:38px;letter-spacing:.1em;padding-left:.1em}}
+.cb-band p{max-width:880px;margin:0 auto;font-size:clamp(16px,1.9vw,20px);font-weight:500;line-height:1.55}
+.mg{columns:5 150px;column-gap:16px}
+.mg .card{display:block;width:100%;margin:0 0 16px;break-inside:avoid;-webkit-column-break-inside:avoid}
+.card.solo .sw{aspect-ratio:1/2}
+.card.sq .sw{aspect-ratio:1/1}
+.card.solo.fmt-30x90 .sw{aspect-ratio:16/9}
+.card.solo.sq .sw{aspect-ratio:4/5}
+.fl[hidden]{display:none}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;animation:fade .4s both}
+.card.hide{display:none}
+@keyframes fade{from{opacity:0;transform:scale(.97)}}
+.card .sw{aspect-ratio:4/5}
+.sw img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.ph-msg{position:absolute;inset:0;z-index:2;display:grid;place-items:center;padding:14px;text-align:center}
+.ph-msg span{display:grid;gap:2px;max-width:90%;padding:10px 14px;border-radius:10px;background:rgba(255,255,255,.9);color:var(--txt);font-size:13px;line-height:1.35;box-shadow:0 6px 18px -10px rgba(0,0,0,.4)}
+.ph-msg b{font:600 20px/1.1 'Cormorant Garamond',Georgia,serif;color:var(--ink)}
+.card .b,.amb .b{padding:20px 22px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
+.tag{font-size:13px;font-weight:600;color:var(--g7)}
+.card h3,.amb h3{font-size:27px}
+.meta{font-size:14.5px}
+.ask{margin-top:auto;padding-top:12px;font-weight:700;font-size:14px;color:var(--g7)}
+.ask:hover{color:var(--g9);text-decoration:underline}
+.note{margin-top:30px;font-size:14px;color:#71717A}
+
+/* Carreaux (motifs CSS) */
+.sw{position:relative}
+.sw::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.65) 2px,transparent 2px) 0 0/50% 100%,linear-gradient(rgba(255,255,255,.65) 2px,transparent 2px) 0 0/100% 50%}
+.marble{background:linear-gradient(118deg,transparent 38%,rgba(90,105,98,.32) 38.6%,transparent 40%),linear-gradient(62deg,transparent 58%,rgba(90,105,98,.2) 58.5%,transparent 60%),linear-gradient(140deg,#f7f9f7,#dde5e0)}
+.marbleg{background:linear-gradient(120deg,transparent 42%,rgba(255,255,255,.5) 42.6%,transparent 44%),linear-gradient(60deg,transparent 62%,rgba(255,255,255,.3) 62.5%,transparent 64%),linear-gradient(140deg,#2D6A4F,#163527)}
+.beton{background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.25),transparent 50%),linear-gradient(135deg,#a3aca7,#7b8680)}
+.bois{background:repeating-linear-gradient(90deg,rgba(0,0,0,.08) 0 2px,transparent 2px 30px),linear-gradient(#c9a47b,#a67c52)}
+.blanc{background:linear-gradient(135deg,#fff,#e9f1ec)}
+.zellige{background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.35),transparent 45%),linear-gradient(135deg,#3E8E68,#1B4332)}
+.ciment{background:conic-gradient(from 45deg at 50% 50%,#1B4332 0 25%,#FAF9F6 0 50%,#40916C 0 75%,#FAF9F6 0) 0 0/50% 50%}
+.ext{background:repeating-linear-gradient(45deg,rgba(0,0,0,.06) 0 6px,transparent 6px 12px),linear-gradient(135deg,#bab3a5,#8f887a)}
+
+/* Ambiances (tapis roulant) */
+.cl[hidden]{display:none}
+.amb-one .amb{margin-right:0}
+.cl{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.amb-w{overflow:hidden;padding:4px 0 8px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.track{display:flex;width:max-content;will-change:transform}
+.amb{flex:none;width:min(310px,78vw);margin-right:22px;background:var(--stone);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.ph{position:relative;aspect-ratio:3/4;overflow:hidden}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.amb .meta{flex:1}
+.amb .btn{margin-top:14px;align-self:flex-start}
+.pierre{background:radial-gradient(circle at 70% 30%,rgba(255,255,255,.3),transparent 50%),linear-gradient(135deg,#d9d4ca,#aaa395)}
+
+/* Avis */
+.rev{display:grid;grid-template-columns:.8fr 1.4fr;gap:56px;align-items:center}
+.score{font:600 clamp(90px,14vw,150px)/1 'Cormorant Garamond',serif;color:var(--g9)}
+.score small{font-size:.32em;color:var(--txt)}
+.stars{color:#F5B301;font-size:26px;letter-spacing:4px}
+blockquote{font:italic 500 clamp(28px,3.6vw,42px)/1.25 'Cormorant Garamond',serif;color:var(--ink);border-left:4px solid var(--g6);padding-left:28px}
+.who{margin-top:20px;display:flex;align-items:center;gap:14px;font-weight:600;color:var(--ink)}
+.av{width:44px;height:44px;border-radius:50%;background:var(--g9);color:#fff;display:grid;place-items:center;font-size:14px}
+.who small{display:block;font-weight:500;color:#71717A}
+
+/* Contact */
+.ct{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:stretch}
+.ct dl{display:grid;gap:22px;margin:6px 0 30px}
+.ct dt{font-weight:700;color:var(--ink)}
+.ct dd a{color:var(--g7);font-weight:600}
+.hrs{display:grid;grid-template-columns:auto auto;justify-content:start;gap:2px 28px}
+.map{border-radius:20px;overflow:hidden;border:1px solid var(--line);min-height:380px}
+.map iframe{width:100%;height:100%;min-height:380px;border:0}
+
+footer{background:#10261C;color:#C7D6CC;padding:44px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+footer b{font:600 26px 'Cormorant Garamond',serif;color:#fff;letter-spacing:.04em}
+footer ul{display:flex;gap:22px;list-style:none;flex-wrap:wrap}
+footer a:hover{color:#fff}
+.fab{position:fixed;right:18px;bottom:18px;z-index:40;width:58px;height:58px;border-radius:50%;background:var(--g7);color:#fff;display:grid;place-items:center;box-shadow:0 12px 26px -8px rgba(64,145,108,.9)}
+.fab .i{width:30px;height:30px}
+
+@media(max-width:900px){
+  section{padding:72px 0}
+  .hero .wrap,.rev,.ct{grid-template-columns:1fr}
+  .tiles{justify-self:center;max-width:520px}
+  .hero-fx{display:none}
+  .rev{gap:28px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.1Z"/></symbol></svg>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="px" viewBox="0 0 48 48">
+    <rect x="36" y="0" width="10" height="10" fill="#fff"/><rect x="24" y="12" width="10" height="10" fill="#4ADE80"/><rect x="36" y="12" width="10" height="10" fill="#E8F5EE"/>
+    <rect x="12" y="24" width="10" height="10" fill="#40916C"/><rect x="24" y="24" width="10" height="10" fill="#fff"/><rect x="36" y="24" width="10" height="10" fill="#4ADE80"/>
+    <rect x="0" y="36" width="10" height="10" fill="#fff"/><rect x="12" y="36" width="10" height="10" fill="#4ADE80"/><rect x="24" y="36" width="10" height="10" fill="#E8F5EE"/><rect x="36" y="36" width="10" height="10" fill="#40916C"/>
+  </symbol>
+</svg>
+
+<main>
+<section class="hero" id="accueil">
+  <svg class="hero-fx" viewBox="0 0 1280 660" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sw" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#16a34a" stop-opacity="0"/><stop offset=".5" stop-color="#22c55e"/><stop offset="1" stop-color="#4ADE80"/></linearGradient>
+      <linearGradient id="wl" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    </defs>
+    <path d="M1030 150 L975 205" stroke="#4ADE80" stroke-width="3" stroke-linecap="round"/>
+    <path d="M1160 150 L1080 228" stroke="url(#wl)" stroke-width="9" stroke-linecap="round"/>
+    <path d="M740 625 C900 590 1060 545 1215 455 C1110 560 940 615 740 650 Z" fill="url(#sw)"/>
+    <path d="M708 660 L888 490" stroke="url(#wl)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M862 660 L925 578" stroke="#4ADE80" stroke-width="3" stroke-linecap="round"/>
+  </svg>
+  <header class="top">
+    <a class="brand" href="#accueil" aria-label="Calicarreaux, l’art du carrelage à Meknès">
+      <svg class="px pxl" viewBox="0 0 48 48" aria-hidden="true"><use href="#px"/></svg>
+      <svg class="mark" viewBox="0 0 120 90" aria-hidden="true">
+        <path d="M8 62 L60 10 L112 62" fill="none" stroke="#4ADE80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="45" y="23" width="30" height="30" transform="rotate(45 60 38)" fill="#fff"/>
+        <rect x="21.8" y="46.2" width="30" height="30" transform="rotate(45 36.8 61.2)" fill="#fff"/>
+        <rect x="68.2" y="46.2" width="30" height="30" transform="rotate(45 83.2 61.2)" fill="#4ADE80"/>
+      </svg>
+      <span class="brand-name"><b>C</b>ALI<b>C</b>ARREAU<b>X</b></span>
+      <svg class="px pxr" viewBox="0 0 48 48" aria-hidden="true"><use href="#px"/></svg>
+    </a>
+    <nav class="menu" aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a><a href="#catalogue">Catalogue</a><a href="#ambiances">Ambiances</a><a href="#avis">Avis</a><a href="#contact">Contact</a>
+      <i class="sep" aria-hidden="true"></i>
+      <a class="menu-wa" href="https://wa.me/212661210444" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg>WhatsApp</a>
+    </nav>
+  </header>
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <p class="kick">L’art du carrelage à Meknès</p>
+      <h1><span>Qualité <i>•</i> Design <i>•</i></span> <span>Conseil <i>•</i> Service</span></h1>
+      <p class="script">Votre intérieur, <em>notre passion</em></p>
+      <p class="lead">Découvrez nos collections d’exception en marbre, céramique et carrelages haut de gamme pour sublimer vos espaces.</p>
+      <div class="cta">
+        <a class="btn btn-logo" href="#catalogue">Découvrir le catalogue <span aria-hidden="true">→</span></a>
+        <a class="btn btn-o" href="https://wa.me/212661210444" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg>Contact sur WhatsApp</a>
+      </div>
+    </div>
+    <div class="tiles" aria-hidden="true">
+      <span class="t tw"></span><span class="t tb1"></span><span class="t tb2"></span><span class="t tb3"></span><span class="t tb4"></span><span class="t tk"></span><span class="t tg"></span>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap why">
+    <div><h3>Un large choix en stock</h3></div>
+    <div><h3>Un showroom à visiter</h3></div>
+    <div><h3>Des conseils fiables</h3></div>
+  </div>
+</section>
+
+<section class="cat-banner" id="catalogue" aria-labelledby="cb-titre">
+  <div class="wrap"><h2 class="cb-t" id="cb-titre">CARRELAGE</h2></div>
+  <div class="cb-band"><p>Découvrez les collections de carrelage fournies : effets marbre, pierre, béton, métal, bois, formats modernes et finitions mates ou brillantes.</p></div>
+</section>
+
+<section class="mint" id="catalogue-liste">
+  <div class="wrap">
+    <div class="sh"><h2>Notre catalogue</h2><p>Un aperçu de nos familles de carreaux. Les références évoluent selon les arrivages : demandez-nous la disponibilité par WhatsApp.</p></div>
+    <div class="fl" id="fl" role="group" aria-label="Filtrer par format"></div>
+    <div class="mg" id="cat"></div>
+    <p class="note">Visuels indicatifs. Les couleurs et textures réelles sont à découvrir en magasin.</p>
+  </div>
+</section>
+
+<section id="ambiances">
+  <div class="wrap">
+    <div class="sh"><h2>Ambiances</h2><p>Des ambiances pour imaginer vos carreaux, pièce par pièce.</p></div>
+    <div class="cl"><button class="ctb" id="pz" aria-pressed="false">Pause</button><button class="ctb" id="sl" aria-pressed="false">Ralentir</button></div>
+  </div>
+  <div id="ag"></div>
+</section>
+
+<section class="mint" id="avis">
+  <div class="wrap rev">
+    <div>
+      <div class="score">5,0<small>/5</small></div>
+      <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+      <p style="margin-top:8px">Note Google</p>
+    </div>
+    <figure>
+      <blockquote>Très bon choix de carrelage. Excellent service et manager fiable ! Je recommande.</blockquote>
+      <figcaption class="who"><span class="av">SH</span><span>Sara Hammoudou<small>Avis Google</small></span></figcaption>
+      <a class="btn btn-w btn-s" style="margin-top:26px;border-color:var(--g9)" href="https://www.google.com/maps/search/?api=1&query=Calicarreaux%20Mekn%C3%A8s" target="_blank" rel="noopener">Voir les avis sur Google</a>
+    </figure>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sh"><h2>Venez nous voir</h2><p>Passez au showroom ou écrivez-nous : nous répondons à vos questions sur les collections et la disponibilité.</p></div>
+    <div class="ct">
+      <div>
+        <dl>
+          <div><dt>Adresse</dt><dd>Meknès, Plus Code VC3J+VX2</dd></div>
+          <div><dt>Téléphone</dt><dd><a href="tel:+212661210444">06 61 21 04 44</a></dd></div>
+          <div><dt>WhatsApp</dt><dd><a href="https://wa.me/212661210444" target="_blank" rel="noopener">06 61 21 04 44</a> et <a href="https://wa.me/212661644575" target="_blank" rel="noopener">06 61 64 45 75</a></dd></div>
+          <div><dt>Horaires</dt><dd class="hrs"><span>Lundi au samedi</span><span>09:00 – 18:00</span><span>Dimanche</span><span>Fermé</span></dd></div>
+        </dl>
+        <div class="cta" style="margin-top:0">
+          <a class="btn btn-g" href="https://wa.me/212661210444" target="_blank" rel="noopener" aria-label="WhatsApp 06 61 21 04 44"><svg class="i"><use href="#wa"/></svg>WhatsApp 1</a>
+          <a class="btn btn-g" href="https://wa.me/212661644575" target="_blank" rel="noopener" aria-label="WhatsApp 06 61 64 45 75"><svg class="i"><use href="#wa"/></svg>WhatsApp 2</a>
+          <a class="btn btn-w" style="border-color:var(--g9)" href="tel:+212661210444">Appeler</a>
+          <a class="btn btn-w" style="border-color:var(--g9)" href="https://www.google.com/maps/dir/?api=1&destination=VC3J%2BVX2%20Mekn%C3%A8s" target="_blank" rel="noopener">Itinéraire</a>
+        </div>
+      </div>
+      <div class="map"><iframe title="Carte : Calicarreaux, Meknès" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=VC3J%2BVX2%20Mekn%C3%A8s&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>CALICARREAUX</b><br>Showroom de carrelage et revêtement, Meknès</div>
+    <ul><li><a href="#catalogue">Catalogue</a></li><li><a href="#ambiances">Ambiances</a></li><li><a href="#avis">Avis</a></li><li><a href="#contact">Contact</a></li></ul>
+    <div>© <span id="yr"></span> Calicarreaux</div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/212661210444" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp"><svg class="i"><use href="#wa"/></svg></a>
+
+<script>
+const WA="https://wa.me/212661210444";
+const lc=t=>t.charAt(0).toLowerCase()+t.slice(1);
+/* Photo introuvable : on garde le motif de carreau et on affiche un message propre, sans toucher à la mise en page */
+function imgFail(img){
+  const box=img.parentElement;
+  if(img.dataset.quiet){img.remove();return}
+  if(!box||box.querySelector(".ph-msg"))return;
+  const m=document.createElement("div");
+  m.className="ph-msg";
+  m.innerHTML="<span>Photo bientôt disponible<b></b></span>";
+  m.querySelector("b").textContent=img.dataset.name||"";
+  box.appendChild(m);
+  img.remove();
+}
+/* ───── CATALOGUE : vos photos ─────
+   Emplacement : à la racine du site (même niveau que index.html)
+   → i:"…"  = NOM EXACT de votre fichier (majuscules, espaces et extension .jpeg / .jpg / .png compris).
+   → f:"…"  = format / dimension (ex. 120x120, 30x90, 60x120) : chaque format reçoit sa classe fmt-<format> (ex. fmt-30x90) et alimente la barre de filtres « Tout / 120x120 / … ».
+   → c:"…"  = effet / matière (marbre, beton, pierre, bois) : conservé dans les données, non utilisé pour les filtres.
+   → solo:1 = photo affichée seule, sans nom ni texte (il suffit de donner f, solo et i). Sans solo:1, la carte affiche nom, texte et bouton WhatsApp.
+   Espaces et accents sont gérés automatiquement (encodeURI) : n’écrivez pas %20. */
+const P=[
+ {n:"AQUA 120x120 Turkey",f:"120x120",c:"marbre",t:"Effet marbre, poli",m:"Fond blanc lumineux et fines veines brun-gris. Origine : Turquie.",k:"marble",i:"AQUA 120x120 Turkey.jpeg"},  // ← nom exact du fichier
+ {n:"MISHA BEIGE 120x120 Turkey",f:"120x120",c:"beton",t:"Effet béton",m:"Teinte claire nuancée, aspect béton. Origine : Turquie.",k:"pierre",i:"MISHA BEIGE 120x120 Turkey.jpeg"},  // ← nom exact du fichier
+ {n:"MISHA GREY 120x120 turkey",f:"120x120",c:"beton",t:"Effet béton, mat",m:"Gris clair nuancé, fini mat. Origine : Turquie.",k:"beton",i:"MISHA GREY 120x120 turkey.jpeg"},  // ← nom exact du fichier
+ {n:"NICE GREY 120x120 Turkey",f:"120x120",c:"beton",t:"Effet béton, mat",m:"Gris clair presque uni, fini mat. Origine : Turquie.",k:"beton",i:"NICE GREY 120x120 Turkey.jpeg"},  // ← nom exact du fichier
+ {n:"NICE IVORY MAT 120x120 Turkey",f:"120x120",c:"beton",t:"Effet béton, mat",m:"Ivoire clair presque uni, fini mat. Origine : Turquie.",k:"blanc",i:"NICE IVORY MAT 120x120 Turkey.jpeg"},  // ← nom exact du fichier
+ {n:"TRAVERTINO 120x120 Turkey",f:"120x120",c:"pierre",t:"Effet travertin, mat",m:"Veinage vertical naturel en tons clairs. Origine : Turquie.",k:"pierre",i:"TRAVERTINO 120x120 Turkey.jpeg"},  // ← nom exact du fichier
+ {f:"30x90",solo:1,i:"WhatsApp Image 2026-12-13 at 16.20.44.jpeg"},  // ← nom exact du fichier (photo seule)
+ {f:"30x90",solo:1,i:"WhatsApp Image 2026-12-13 at 16.20.44 (1).jpeg"},  // ← nom exact du fichier (photo seule)
+ {f:"30x90",solo:1,i:"WhatsApp Image 2026-12-13 at 16.20.43.jpeg"},  // ← nom exact du fichier (photo seule)
+ {f:"30x90",solo:1,i:"WhatsApp Image 2026-12-13 at 16.20.43 (2).jpeg"},  // ← nom exact du fichier (photo seule)
+ {f:"30x90",solo:1,i:"WhatsApp Image 2026-12-13 at 16.20.43 (1).jpeg"},  // ← nom exact du fichier (photo seule)
+ {f:"30x90",solo:1,i:"WhatsApp Image 2026-12-13 at 16.20.42.jpeg"},  // ← nom exact du fichier (photo seule)
+ {f:"30x90",solo:1,i:"WhatsApp Image 2026-12-13 at 16.20.42 (1).jpeg"},  // ← nom exact du fichier (photo seule)
+ {f:"30x90",solo:1,i:"WhatsApp Image 2026-12-13 at 16.20.41.jpeg"},  // ← nom exact du fichier (photo seule)
+ {f:"30x90",solo:1,i:"WhatsApp Image 2026-12-13 at 16.20.40.jpeg"}  // ← nom exact du fichier (photo seule)
+];
+const fk=f=>f.toLowerCase().replace(/\s/g,"").split("x").map(Number).sort((a,b)=>a-b).join("x");
+const area=f=>f.toLowerCase().split("x").reduce((a,b)=>a*b,1);
+const byFormat=list=>{const g={};list.forEach(x=>{const k=fk(x.f);(g[k]=g[k]||{k:k,f:x.f,items:[]}).items.push(x)});return Object.values(g).sort((a,b)=>area(b.f)-area(a.f))};
+const cardP=p=>p.solo
+ ?`<article class="card solo${p.f.toLowerCase().split("x")[0]===p.f.toLowerCase().split("x")[1]?" sq":""}"><div class="sw pierre"><img src="${encodeURI(p.i)}" alt="Carrelage ${p.f} en showroom" data-quiet="1" loading="lazy" decoding="async" onerror="imgFail(this)"></div></article>`
+ :`<article class="card${p.f.toLowerCase().split("x")[0]===p.f.toLowerCase().split("x")[1]?" sq":""}"><div class="sw ${p.k}"><img src="${encodeURI(p.i)}" alt="Carrelage ${p.n} : ${lc(p.t)}" data-name="${p.n}" loading="lazy" decoding="async" onerror="imgFail(this)"></div><div class="b"><span class="tag">${p.t}</span><h3>${p.n}</h3><p class="meta">${p.m}</p><a class="ask" href="${WA}?text=${encodeURIComponent("Bonjour Calicarreaux, je souhaite des informations sur : "+p.n)}" target="_blank" rel="noopener">Demander sur WhatsApp</a></div></article>`;
+const cat=document.getElementById("cat"),fl=document.getElementById("fl"),FG=byFormat(P);
+cat.innerHTML=P.slice().sort((a,b)=>area(b.f)-area(a.f)).map(p=>{const k=fk(p.f);return cardP(p).replace('class="',`data-k="${k}" data-format="${k}" class="fmt-${k} `)}).join("");
+fl.innerHTML='<button class="f" data-f="all" aria-pressed="true">Tout</button>'+FG.map(g=>`<button class="f" data-f="${g.k}" aria-pressed="false">${g.f}</button>`).join("");
+fl.addEventListener("click",ev=>{const b=ev.target.closest(".f");if(!b)return;
+  fl.querySelectorAll(".f").forEach(x=>x.setAttribute("aria-pressed",x===b));
+  cat.querySelectorAll(".card").forEach(c=>c.classList.toggle("hide",!(b.dataset.f==="all"||c.classList.contains("fmt-"+b.dataset.f))));
+});
+
+/* ───── AMBIANCES : vos photos ─────
+   Emplacement : à la racine du site (même niveau que index.html)
+   → i:"…"  = NOM EXACT de votre fichier (majuscules, espaces et extension .jpeg / .jpg / .png compris).
+   → f:"…"  = dimension (ex. 25x75, 30x60) : chaque dimension a automatiquement sa propre rangée.
+     (25x75 et 75x25 sont regroupés ensemble). Le nom affiché est celui de  n:"…".
+   → solo:1 = photo seule, sans texte. Pour afficher nom, description et bouton WhatsApp, remplacez solo:1 par n:"…", t:"…", d:"…". */
+const A=[
+ {n:"ANITA 25x75",f:"25x75",t:"Effet marbre blanc, veines grises",d:"Salle de bain lumineuse, avec pièce décor en relief.",k:"marble",i:"ANITA 25x75 amb.jpeg"}  // ← nom exact du fichier
+];
+const ag=document.getElementById("ag"),pz=document.getElementById("pz"),sl=document.getElementById("sl");
+const cardFull=a=>`<article class="amb"><div class="ph sw ${a.k}"><img src="${encodeURI(a.i)}" alt="Carrelage ${a.n} : ${lc(a.t)}" data-name="${a.n}" loading="lazy" decoding="async" onerror="imgFail(this)"></div><div class="b"><span class="tag">${a.t}</span><h3>${a.n}</h3><p class="meta">${a.d}</p><a class="btn btn-g btn-s" href="${WA}?text=${encodeURIComponent("Bonjour Calicarreaux, l’ambiance « "+a.n+" » m’intéresse. Pouvez-vous me conseiller ?")}" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg>Demander sur WhatsApp</a></div></article>`;
+const card=a=>a.solo?`<article class="amb solo"><div class="ph sw ${a.k||"pierre"}"><img src="${encodeURI(a.i)}" alt="Carrelage ${a.f} en ambiance" data-quiet="1" loading="lazy" decoding="async" onerror="imgFail(this)"></div></article>`:cardFull(a);
+const AG=byFormat(A);
+ag.innerHTML=AG.map(g=>{const m=g.items.length;
+  if(m<2)return `<div class="fg amb-fmt amb-fmt-${g.k}" id="ambiances-${g.k}" data-format="${g.k}"><div class="wrap"><h3 class="fh">Format ${g.f}</h3><div class="amb-one">${g.items.map(card).join("")}</div></div></div>`;
+  const r=Math.max(1,Math.ceil(2600/(m*332))),half=Array.from({length:r},()=>g.items.map(card).join("")).join("");
+  return `<div class="fg amb-fmt amb-fmt-${g.k}" id="ambiances-${g.k}" data-format="${g.k}"><div class="wrap"><h3 class="fh">Format ${g.f}</h3></div><div class="amb-w" data-m="${m}" data-n="${m*r}"><div class="track">${half+half}</div></div></div>`}).join("");
+let user=false,slow=false;
+const rows=[...ag.querySelectorAll(".amb-w")].map(aw=>{
+  const tk=aw.firstElementChild,m=+aw.dataset.m,n=+aw.dataset.n;
+  [...tk.children].slice(m).forEach(c=>{c.setAttribute("aria-hidden","true");c.querySelectorAll("a").forEach(a=>a.tabIndex=-1)});
+  const s={aw:aw,hover:false,tt:0,anim:tk.animate([{transform:"translateX(0)"},{transform:"translateX(-50%)"}],{duration:n*10000,iterations:Infinity})};
+  s.apply=()=>(user||s.hover)?s.anim.pause():s.anim.play();
+  aw.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse"){s.hover=true;s.apply()}});
+  aw.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse"){s.hover=false;s.apply()}});
+  aw.addEventListener("focusin",()=>{s.hover=true;s.apply()});
+  aw.addEventListener("focusout",()=>{s.hover=false;s.apply()});
+  aw.addEventListener("touchstart",()=>{clearTimeout(s.tt);s.hover=true;s.apply()},{passive:true});
+  ["touchend","touchcancel"].forEach(t=>aw.addEventListener(t,()=>{s.tt=setTimeout(()=>{s.hover=false;s.apply()},1800)},{passive:true}));
+  return s});
+if(!rows.length)document.querySelector(".cl").hidden=true;
+const applyAll=()=>rows.forEach(s=>s.apply());
+pz.addEventListener("click",()=>{user=!user;pz.setAttribute("aria-pressed",user);pz.textContent=user?"Reprendre":"Pause";applyAll()});
+sl.addEventListener("click",()=>{slow=!slow;sl.setAttribute("aria-pressed",slow);sl.textContent=slow?"Vitesse normale":"Ralentir";rows.forEach(s=>s.anim.updatePlaybackRate(slow?.4:1))});
+if(matchMedia("(prefers-reduced-motion:reduce)").matches){user=true;pz.textContent="Reprendre";pz.setAttribute("aria-pressed",true);rows.forEach(s=>s.aw.style.overflowX="auto");applyAll()}
+
+
+document.getElementById("yr").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
